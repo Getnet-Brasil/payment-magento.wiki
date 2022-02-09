@@ -1,0 +1,94 @@
+## Dúvidas Comuns
+<details>
+<summary>
+<i>Onde obter as informações de credenciais?</i>
+</summary>
+
+Para o Ambiente de produção, os dados estão disponíveis em:
+
+[Minha Conta > Produtos e Serviços > Chaves de autenticação Plataforma Digital](https://minhaconta.getnet.com.br/produtos-servicos/chaves)
+
+> :warning: **Atenção**: As suas chaves ficam codificadas depois de 7 dias que criou a conta Getnet. Após esse prazo você precisa entrar em contato com 4020-4009.
+
+No Ambiente Sandbox:
+
+[Menu Configurações](https://developers.getnet.com.br/dashboard#/api)
+
+</details>
+<details>
+<summary>
+<i>Preciso homologar esse módulo?</i>
+</summary>
+
+Não, esse módulo já foi homologado pela Getnet.
+
+</details>
+<details>
+<summary>
+<i>Como obter suporte?</i>
+</summary>
+
+Você pode desde reportar um [issues](https://github.com/elisei/getnet/issues) ou ainda caso precise informar dados restritos encaminhar um email para getnet@o2ti.com
+
+</details>
+<details>
+<summary>
+<i>Posso realizar teste diretamente em produção?</i>
+</summary>
+
+Não é recomendado que faça teste em produção, no entanto os métodos de pagamentos por **Pix** ou **Boleto Bancário**, não afetaria o score da análise de risco, mas lembre-se que pode ser cobrado por sua geração. Use o ambiente de Sandbox para testes gratuitos.
+
+> :warning: **Atenção**: Nunca realize teste no ambiente de produção com o meio de pagamento por cartão de crédito.
+
+</details>
+<details>
+<summary>
+<i>Como realizar um teste?</i>
+</summary>
+
+Você precisa criar uma conta no [ambiente sandbox](https://developers.getnet.com.br/register) da Getnet. E então configurar o módulo para esse novo ambiente.
+
+</details>
+
+<details>
+<summary>
+<i>Qual número de cartão eu posso usar para teste?</i>
+</summary>
+
+Quando o ambiente está definido como **sandbox**, você pode usar qualquer número válido, que pode ser gerado por [aqui](https://www.4devs.com.br/gerador_de_numero_cartao_credito).
+
+Você ainda pode testar cenários específicos como por exemplo:
+
+|Bandeira|Número do Cartão|Tipo de Teste|Resultado do Teste|
+|:---:|--- |--- |--- |
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270005|Transação Não Autorizada|:no_entry_sign: Saldo Insuficiente|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
+|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
+|![Visa](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+
+</details>
+
+
+## Soluções de Problemas
+<details>
+<summary>
+<i>Erro - O pagamento por boleto não está habilitado para esse estabelecimento.</i>
+</summary>
+
+Apenas clientes do banco Santander podem emitir boletos.
+
+Caso já seja um cliente do banco Santander entre em contato com seu gerente de contas Santander, para obter:
+
+- Definir o certificado digital como o da Getnet
+- O convênio deve estar vinculado a caixa postal da Getnet
+- E contrato CISA
+
+Após obtido, deve se encaminhar as informações para suporte da [Getnet](mailto:suporte.edigital@getnet.com.br?subject=Boleto).
+
+
+</details>

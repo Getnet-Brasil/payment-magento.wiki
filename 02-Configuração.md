@@ -1,0 +1,121 @@
+A configuração do nosso meio de pagamento em sua loja deverá ser feita em:
+
+Lojas > Configurações > Configuração > Vendas > Forma de pagamento
+
+
+# Credenciais
+Aqui será definido a configuração global do método de pagamento
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Nome da Loja|Website|Insira o nome a ser exibido na fatura.|
+|Ambiente|Website|Defini onde será processado o pagamento. Opção: Produção/Sandbox|
+|Seller Id|Website|Esse valor está presente em sua conta Getnet.|
+|Client Id|Website|Esse valor está presente em sua conta Getnet.|
+|Secret Id|Website|Esse valor está presente em sua conta Getnet.|
+|Debug|Website|Atenção não use debugar quando em ambiente de produção. Opção: Sim/Não|
+
+# Cartão de crédito
+Aqui você define a configuração para compra com cartão de crédito.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
+|Título|Website|O nome do método de pagamento.|
+|Habilitar Cofre|Website|(Vault) Define se o cliente poderá salvar e usar um cartão de crédito.|
+|Tipos de Cartão de Crédito|Website|Define as bandeiras de cartão aceitas.|
+|Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
+|Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
+|Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
+|Pagamento de países específicos|Website|Identifica os países específicos dos quais você aceita pagamentos.|
+|Order de exibição|Website|Define a ordem de exibição da forma de pagamento no checkout. Inicia com 0, onde 0 será exibido antes de 1, 2...|
+|Ação do Pagamento|Website|Define a ação que o pagamento terá. Opções: 1 - Autorização, onde há apenas a autorização para uma futura captura / 2 - Autorização e Captura, onde haverá a captura do valor final.|
+
+## Captura de dados do pagador
+Esse grupo de configuração permite alterar dados iniciais ou coletar maiores dados para o pagamento diretamente no formulário de venda.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Capturar documento fiscal (CPF ou CNPJ) na guia de pagamento?|Website|O CPF/CNPJ será capturado no formulário de pagamento. Opção: Sim/Não|
+|Capturar telefone no formulário de pagamento?|Website|O telefone será capturado no formulário de pagamento. Opção: Sim/Não|
+
+## Parcelamento e Juros
+Esse grupo de configuração permite definir regra de cobrança de juros para o parcelamento
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Taxa de juro|Website|Define o tipo de juros a ser cobrado. Opções: Juros Simples/Juros Composto|
+|Valor mínimo da parcela|Website|Define o menor valor que uma parcela pode ter.|
+|Número máximo de parcelas|Website|Define o número máximo de parcela disponível no site. Formato, número inteiro de 1 até 12|
+|Juros da 2ª parcela|Website|Valor do juros da parcela.|
+|Juros da 3ª parcela|Website|Valor do juros da parcela.|
+|Juros da 4ª parcela|Website|Valor do juros da parcela.|
+|Juros da 5ª parcela|Website|Valor do juros da parcela.|
+|Juros da 6ª parcela|Website|Valor do juros da parcela.|
+|Juros da 7ª parcela|Website|Valor do juros da parcela.|
+|Juros da 8ª parcela|Website|Valor do juros da parcela.|
+|Juros da 9ª parcela|Website|Valor do juros da parcela.|
+|Juros da 10ª parcela|Website|Valor do juros da parcela.|
+|Juros da 11ª parcela|Website|Valor do juros da parcela.|
+|Juros da 12ª parcela|Website|Valor do juros da parcela.|
+
+# Boleto Bancário
+Aqui você define a configuração para compra via boleto bancário.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
+|Título|Website|O nome do método de pagamento.|
+|Dias de vencimento|Website|Número de dias que o cliente terá para o pagamento do boleto. Formato: número|
+|Instrução durante o checkout|Informação exibida para o cliente no checkout|
+|Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
+|Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
+|Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
+|Pagamento de países específicos|Website|Identifica os países específicos dos quais você aceita pagamentos.|
+|Order de exibição|Website|Define a ordem de exibição da forma de pagamento no checkout. Inicia com 0, onde 0 será exibido antes de 1, 2...|
+|Ação do Pagamento|Website|Define a ação que o pagamento terá. Opção: Venda, criação de um pedido pendente de pagamento.|
+
+## Captura de dados do pagador
+Esse grupo de configuração permite alterar dados iniciais ou coletar maiores dados para o pagamento diretamente no formulário de venda.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Capturar documento fiscal (CPF ou CNPJ) na guia de pagamento?|Website|O CPF/CNPJ será capturado no formulário de pagamento. Opção: Sim/Não|
+|Capturar nome no formulário de pagamento?|Website|O nome do pagador será capturado no formulário de pagamento. Opção: Sim/Não|
+
+# Pix
+Aqui você define a configuração para compra via PIX.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
+|Título|Website|O nome do método de pagamento.|
+|Instrução durante o checkout|Informação exibida para o cliente no checkout|
+|Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
+|Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
+|Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
+|Pagamento de países específicos|Website|Identifica os países específicos dos quais você aceita pagamentos.|
+|Order de exibição|Website|Define a ordem de exibição da forma de pagamento no checkout. Inicia com 0, onde 0 será exibido antes de 1, 2...|
+|Ação do Pagamento|Website|Define a ação que o pagamento terá. Opção: Venda, criação de um pedido pendente de pagamento.|
+
+# Antifraude
+Ao ativar o antifraude lembre de incluir o novo cookie em sua página de descrição de cookies usados no site.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
+
+# Notificação
+Contém as informações que precisa para definir o CallBack em sua conta Getnet.
+
+Lembre-se de editar a url sugerida para a real do seu site.
+
+# Definição de Relacionamento de Campos
+Aqui você mapeia os principais campos de sua loja com a API da Getnet.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|O CPF/CNPJ será um atributo obtido do|Website|Em qual tipo de formulário está o sendo inserido o CPF/CNPJ. Opções: Formulário de Cadastro (taxvat) / Formulário de Endereço (vat_id)|
+|O campo Rua é a|Website|Em qual linha de endereço está o sendo inserido o campo.|
+|O campo Número é a|Website|Em qual linha de endereço está o sendo inserido o campo.|
+|O campo Bairro é a|Website|Em qual linha de endereço está o sendo inserido o campo.|
+|O campo Complemento é a|Website|Em qual linha de endereço está o sendo inserido o campo.|
