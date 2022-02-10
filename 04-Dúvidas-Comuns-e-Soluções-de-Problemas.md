@@ -73,6 +73,34 @@ Você ainda pode testar cenários específicos como por exemplo:
 
 </details>
 
+<details>
+<summary>
+<i>Eu não posso configurar o cron em minha loja, o que faço?</i>
+</summary>
+
+É realmente necessário que a rotina de atualização do token de pagamento seja efetuada, em nosso módulo entregamos ao cron da Magento essa tarefa, no entanto como medida alternativa você pode:
+
+Rodar apenas o grupo de tarefas Getnet
+
+Abra o crontab do servidor:
+```ssh
+crontab -e
+```
+
+Insira o código baixo no arquivo e salve, lembrando de editar o caminho da root da sua magento.
+
+```ssh
+*/15 * * * * /usr/bin/php /var/www/html/bin/magento cron:run --group getnet_paymentmagento_base
+```
+
+Ou implementar apenas a execução de refresh do token
+
+```ssh
+*/15 * * * * /usr/bin/php /var/www/html/bin/magento getnet:basic:referesh_token
+```
+Note que nesse cenário o serviço de conciliação de status não irá ser acionado, por isso não aconselhamos essa ação.
+
+</details>
 
 ## Soluções de Problemas
 <details>
