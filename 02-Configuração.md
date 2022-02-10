@@ -58,6 +58,21 @@ Esse grupo de configuração permite definir regra de cobrança de juros para o 
 |Juros da 11ª parcela|Website|Valor do juros da parcela.|
 |Juros da 12ª parcela|Website|Valor do juros da parcela.|
 
+# Pix
+Aqui você define a configuração para compra via PIX.
+
+|Campo|Visão|Descrição|
+|--- |--- |--- |
+|Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
+|Título|Website|O nome do método de pagamento.|
+|Instrução durante o checkout|Informação exibida para o cliente no checkout|
+|Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
+|Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
+|Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
+|Pagamento de países específicos|Website|Identifica os países específicos dos quais você aceita pagamentos.|
+|Order de exibição|Website|Define a ordem de exibição da forma de pagamento no checkout. Inicia com 0, onde 0 será exibido antes de 1, 2...|
+|Ação do Pagamento|Website|Define a ação que o pagamento terá. Opção: Venda, criação de um pedido pendente de pagamento.|
+
 # Boleto Bancário
 Aqui você define a configuração para compra via boleto bancário.
 
@@ -82,14 +97,18 @@ Esse grupo de configuração permite alterar dados iniciais ou coletar maiores d
 |Capturar documento fiscal (CPF ou CNPJ) na guia de pagamento?|Website|O CPF/CNPJ será capturado no formulário de pagamento. Opção: Sim/Não|
 |Capturar nome no formulário de pagamento?|Website|O nome do pagador será capturado no formulário de pagamento. Opção: Sim/Não|
 
-# Pix
-Aqui você define a configuração para compra via PIX.
+
+# Getpay
+Gere links para vendas externas, mantendo sempre a sua loja atualizada.
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
 |Título|Website|O nome do método de pagamento.|
-|Instrução durante o checkout|Informação exibida para o cliente no checkout|
+|Tipos de produto|Website|Classe do produto que vende.|
+|Métodos Permitidos|Website|Métodos de pagamento que vão estar disponíveis no checkout Getnet.|
+|Número máximo de parcelas|Website|Número máximo de parcelas disponíveis no checkout Getnet.|
+|Ação do Pagamento|Website|Define a ação que o pagamento terá. Opção: Venda, criação de um pedido pendente de pagamento.|
 |Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
 |Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
 |Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
