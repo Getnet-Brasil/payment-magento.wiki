@@ -92,3 +92,27 @@ Após obtido, deve se encaminhar as informações para suporte da [Getnet](mailt
 
 
 </details>
+
+## Compatibilidade
+
+<details>
+<summary>
+<i>Magento 2.4.0 até 2.4.3-x</i>
+</summary>
+
+Compatível com nossa branch [Magento@2.4](https://github.com/getnet-adquirencia/payment-magento/tree/Magento%402.4) e versionado com 100.2.x.
+
+É necessário ter o cron ativo e configurado.
+
+</details>
+
+<details>
+<summary>
+<i>Magento 2.3.0 até 2.3.x</i>
+</summary>
+
+Compatível com nossa branch [Magento@2.3](https://github.com/getnet-adquirencia/payment-magento/tree/Magento%402.3) e versionado com 100.3.x.
+
+É necessário ter o cron ativo e configurado.
+
+</details>
