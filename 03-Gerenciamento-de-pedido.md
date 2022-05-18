@@ -42,6 +42,8 @@ Dada a definição da "Ação do Pagamento" como "Pedido" o seguinte cenário es
 > :warning: **Atenção**: Ações como "Cancelar", "Faturar" (no método off-line) pode ser realizadas pelo administrador da loja, no entanto não terá nenhum reflexo o status final da venda junto ao Santander.
 
 ## Notificação
+> :warning: **Atenção**: Para receber CallBack é necessário enviar email para solicitar liberação da url, para suporte.edigital@getnet.com.br.
+
 Após configurar os CallBack em sua conta Getnet haverá a comunicação com o seu site para definir os status finais desse pedido, que podem ser:
 
 Processado - Processing
