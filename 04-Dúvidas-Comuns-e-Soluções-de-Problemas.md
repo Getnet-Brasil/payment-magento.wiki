@@ -1,6 +1,31 @@
 ## Dúvidas Comuns
 <details>
 <summary>
+<i>Erro 401</i>
+</summary>
+
+Para realizar vendas é necessário configurar suas [credenciais](https://github.com/getnet-adquirencia/payment-magento/wiki/02-Configura%C3%A7%C3%A3o#credenciais).
+
+Além disso é necessário ativar o cron da loja:
+```ssh
+bin/magento cron:install
+```
+**Ou criar um cron exclusivo** para a getnet
+```ssh
+crontab -e
+*/15 * * * * /usr/bin/php /var/www/html/bin/magento cron:run --group getnet_paymentmagento_base
+```
+
+Alternativamente você ainda pode antes de cada teste rodar a geração do token manualmente:
+```ssh
+bin/magento getnet:basic:referesh_token
+```
+
+> :warning: **Atenção**: Os ambientes de Produção, Sandbox ou Homolog, possuem credenciais exclusivas para cada uma delas.
+
+</details>
+<details>
+<summary>
 <i>Onde obter as informações de credenciais?</i>
 </summary>
 
