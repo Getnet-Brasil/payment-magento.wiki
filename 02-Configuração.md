@@ -4,7 +4,11 @@ Lojas > Configurações > Configuração > Vendas > Forma de pagamento
 
 
 # Credenciais
-Aqui será definido a configuração global do método de pagamento
+Aqui será definido a configuração global do método de pagamento.
+
+![image](https://user-images.githubusercontent.com/1786389/208671324-a09aec62-8139-4dfb-8585-d2e5a8846c8f.png)
+
+Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
@@ -17,6 +21,10 @@ Aqui será definido a configuração global do método de pagamento
 
 # Cartão de crédito
 Aqui você define a configuração para compra com cartão de crédito.
+
+![image](https://user-images.githubusercontent.com/1786389/208671519-9ca696ed-e7ba-4135-94b6-8b6c882577ca.png)
+
+Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
@@ -34,13 +42,22 @@ Aqui você define a configuração para compra com cartão de crédito.
 ## Captura de dados do pagador
 Esse grupo de configuração permite alterar dados iniciais ou coletar maiores dados para o pagamento diretamente no formulário de venda.
 
+![image](https://user-images.githubusercontent.com/1786389/208671678-15d80ca0-c120-40c5-b410-a0bdca1b8b49.png)
+
+Detalhes dos Campos
+
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Capturar documento fiscal (CPF ou CNPJ) na guia de pagamento?|Website|O CPF/CNPJ será capturado no formulário de pagamento. Opção: Sim/Não|
 |Capturar telefone no formulário de pagamento?|Website|O telefone será capturado no formulário de pagamento. Opção: Sim/Não|
 
 ## Parcelamento e Juros
-Esse grupo de configuração permite definir regra de cobrança de juros para o parcelamento
+Esse grupo de configuração permite definir regra de cobrança de juros para o parcelamento.
+
+![image](https://user-images.githubusercontent.com/1786389/208671794-531d47fa-63c8-417a-b483-0db112e27bd6.png)
+
+Detalhes dos Campos
+
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Taxa de juro|Website|Define o tipo de juros a ser cobrado. Opções: Juros Simples/Juros Composto|
@@ -60,6 +77,10 @@ Esse grupo de configuração permite definir regra de cobrança de juros para o 
 
 # Pix
 Aqui você define a configuração para compra via PIX.
+
+![image](https://user-images.githubusercontent.com/1786389/208671884-9c0d2742-3cce-48e7-9686-b67ca3cbcc88.png)
+
+Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
@@ -92,6 +113,10 @@ Aqui você define a configuração para compra via boleto bancário.
 ## Captura de dados do pagador
 Esse grupo de configuração permite alterar dados iniciais ou coletar maiores dados para o pagamento diretamente no formulário de venda.
 
+![image](https://user-images.githubusercontent.com/1786389/208671982-648b4883-7c9a-4303-a9d9-4fe41589ef2c.png)
+
+Detalhes dos Campos
+
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Capturar documento fiscal (CPF ou CNPJ) na guia de pagamento?|Website|O CPF/CNPJ será capturado no formulário de pagamento. Opção: Sim/Não|
@@ -100,6 +125,10 @@ Esse grupo de configuração permite alterar dados iniciais ou coletar maiores d
 
 # Getpay
 Gere links para vendas externas, mantendo sempre a sua loja atualizada.
+
+![image](https://user-images.githubusercontent.com/1786389/208672145-d59636f3-535e-4c46-bb26-093d23b9dcd9.png)
+
+Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
@@ -119,6 +148,10 @@ Gere links para vendas externas, mantendo sempre a sua loja atualizada.
 # Antifraude
 Ao ativar o antifraude lembre de incluir o novo cookie em sua página de descrição de cookies usados no site.
 
+![image](https://user-images.githubusercontent.com/1786389/208672249-777249b6-5c70-41fa-8112-ebdf85207826.png)
+
+Detalhes dos Campos
+
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
@@ -128,8 +161,14 @@ Contém as informações que precisa para definir o CallBack em sua conta Getnet
 
 Lembre-se de editar a url sugerida para a real do seu site.
 
+![image](https://user-images.githubusercontent.com/1786389/208672352-0b2d3505-c032-40ac-be44-406419ad18e7.png)
+
 # Definição de Relacionamento de Campos
 Aqui você mapeia os principais campos de sua loja com a API da Getnet.
+
+![image](https://user-images.githubusercontent.com/1786389/208672467-e6935b37-a01b-444f-93b9-a3f960ba35fa.png)
+
+Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
