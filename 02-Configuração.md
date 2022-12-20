@@ -98,6 +98,10 @@ Detalhes dos Campos
 # Boleto Bancário
 Aqui você define a configuração para compra via boleto bancário.
 
+![image](https://user-images.githubusercontent.com/1786389/208671982-648b4883-7c9a-4303-a9d9-4fe41589ef2c.png)
+
+Detalhes dos Campos
+
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
@@ -114,7 +118,7 @@ Aqui você define a configuração para compra via boleto bancário.
 ## Captura de dados do pagador
 Esse grupo de configuração permite alterar dados iniciais ou coletar maiores dados para o pagamento diretamente no formulário de venda.
 
-![image](https://user-images.githubusercontent.com/1786389/208671982-648b4883-7c9a-4303-a9d9-4fe41589ef2c.png)
+![image](https://user-images.githubusercontent.com/1786389/208671678-15d80ca0-c120-40c5-b410-a0bdca1b8b49.png)
 
 Detalhes dos Campos
 
