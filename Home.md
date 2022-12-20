@@ -1,4 +1,4 @@
-<img src="../Magento@2.4/view/adminhtml/web/images/logo.svg" align="right" width="200"/>
+<img src="../../raw/Magento@2.4/view/adminhtml/web/images/logo.svg" align="right" width="200"/>
 
 ## Seja bem-vindo a Getnet
 Pagamentos Digitais Getnet
