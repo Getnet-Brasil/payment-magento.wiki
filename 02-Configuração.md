@@ -14,7 +14,7 @@ Detalhes dos Campos
 |--- |--- |--- |
 |Nome da Loja|Website|Insira o nome a ser exibido na fatura.|
 |Dinâmico Mcc|Website|Insira o código do seu MCC. Consulte seu gerente de contas Getnet para obter esse valor.|
-|Ambiente|Website|Defini onde será processado o pagamento. Opção: Produção/Sandbox|
+|Ambiente|Website|Defini onde será processado o pagamento. Opção: Produção/Sandbox/Homologação|
 |Seller Id|Website|Esse valor está presente em sua conta Getnet.|
 |Client Id|Website|Esse valor está presente em sua conta Getnet.|
 |Secret Id|Website|Esse valor está presente em sua conta Getnet.|
