@@ -31,6 +31,7 @@ Outros exemplos de log:
 ```
 
 Nele temos a estrutura de 'request', o request é o payload encaminhado para a Getnet durante a solicitação.
+
 Em response é possível ver que Getnet retornou o erro GENERIC-412
 
 
