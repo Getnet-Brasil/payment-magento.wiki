@@ -44,10 +44,12 @@ Uma vez identificado o problema, conforme detalhamos acima, agora é possível b
 Esse é um erro de autenticação de sua conta, nesse erro é importante analisar:
 
 1 - Verificar se os seus dados estão corretamente preenchidos em [credenciais](https://github.com/getnet-adquirencia/payment-magento/wiki/02-Configura%C3%A7%C3%A3o#credenciais).
+
 2 - Verificar se o cron está ativo:
 ```ssh
 bin/magento cron:install
 ```
+
 3 - Testar manualmente a geração do token de autenticação:
 ```ssh
 bin/magento getnet:basic:referesh_token
