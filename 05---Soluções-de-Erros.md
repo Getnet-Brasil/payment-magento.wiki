@@ -12,9 +12,8 @@ O log será criado em:
 
 Sua estrutura é:
 ```ssh
-[XXXX-XX-XX XX:XX:XX] report.DEBUG: array (
+[2022-12-08 22:35:42] report.DEBUG: array (
   'url' => 'https://api.getnet.com.br/v1/tokens/card',
-08:40:45.128
   'response' => '{   "message": "Unauthorized",   "name": "GatewayAuthenticationOAuth2ServiceError",   "status_code": 401,   "details": [     {       "status": "DENIED",       "error_code": "AUTHENTICATION-401",       "description": "Unauthorized",       "description_detail": "Invalid client credentials"     }   ] }',
 ) [] []
 ```
