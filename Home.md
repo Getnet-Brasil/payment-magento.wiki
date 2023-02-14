@@ -13,3 +13,4 @@ Para facilitar o uso e instalação do módulo preparamos páginas detalhando as
 2. [Configuração](../wiki/02-Configuração)
 3. [Gerenciamento de pedido](../wiki/03-Gerenciamento-de-pedido)
 4. [Dúvidas e Soluções de Problemas](../wiki/04-Dúvidas-Comuns-e-Soluções-de-Problemas)
+5. [Soluções de Erros](../wiki/05---Solu%C3%A7%C3%B5es-de-Erros)
