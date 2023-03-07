@@ -55,7 +55,7 @@ bin/magento cron:install
 bin/magento getnet:basic:referesh_token
 ```
 
-A Getnet trabalha com uma autenticação via bearer, esse token é gerado a cada 1/4 de hora sendo o cron da plataforma o responsável por essa ação. 
+A Getnet trabalha com uma autenticação via bearer, esse token é gerado a cada 1/4 de hora sendo o cron da plataforma é o responsável por essa ação por isso precisa estar ativo. 
 
 ### Erro GENERIC-412
 Esse erro é configuração da conta Getnet você deve entrar em contato com o suporte da Getnet para a solução. Não é necessário nenhuma alteração no módulo.
