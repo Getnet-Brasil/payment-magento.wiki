@@ -86,15 +86,15 @@ Você ainda pode testar cenários específicos como por exemplo:
 
 |Bandeira|Número do Cartão|Tipo de Teste|Resultado do Teste|
 |:---:|--- |--- |--- |
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270005|Transação Não Autorizada|:no_entry_sign: Saldo Insuficiente|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
-|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
-|![Visa](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270005|Transação Não Autorizada|:no_entry_sign: Saldo Insuficiente|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
+|![Visa](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
 
 </details>
 
