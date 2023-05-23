@@ -4,7 +4,7 @@
 <i>Erro 401</i>
 </summary>
 
-Para realizar vendas é necessário configurar suas [credenciais](https://github.com/getnet-adquirencia/payment-magento/wiki/02-Configura%C3%A7%C3%A3o#credenciais).
+Para realizar vendas é necessário configurar suas [credenciais](https://github.com/Getnet-Brasil/payment-magento/wiki/02-Configura%C3%A7%C3%A3o#credenciais).
 
 Além disso é necessário ativar o cron da loja:
 ```ssh
@@ -53,7 +53,7 @@ Não, esse módulo já foi homologado pela Getnet.
 <i>Como obter suporte?</i>
 </summary>
 
-Você pode desde reportar um [issues](https://github.com/elisei/getnet/issues) ou ainda caso precise informar dados restritos encaminhar um email para getnet@o2ti.com
+Você pode desde reportar um [issues](https://github.com/Getnet-Brasil/payment-magento/issues) ou ainda caso precise informar dados restritos encaminhar um email para getnet@o2ti.com
 
 </details>
 <details>
@@ -86,15 +86,15 @@ Você ainda pode testar cenários específicos como por exemplo:
 
 |Bandeira|Número do Cartão|Tipo de Teste|Resultado do Teste|
 |:---:|--- |--- |--- |
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270005|Transação Não Autorizada|:no_entry_sign: Saldo Insuficiente|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
-|![Mastercard](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
-|![Visa](https://github.com/elisei/getnet/raw/main/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270005|Transação Não Autorizada|:no_entry_sign: Saldo Insuficiente|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
+|![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
+|![Visa](https://github.com/Getnet-Brasil/payment-magento/raw/main/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
 
 </details>
 
@@ -153,7 +153,7 @@ Após obtido, deve se encaminhar as informações para suporte da [Getnet](mailt
 <i>Magento 2.4.0 até 2.4.3-x</i>
 </summary>
 
-Compatível com nossa branch [Magento@2.4](https://github.com/getnet-adquirencia/payment-magento/tree/Magento%402.4) e versionado com 100.2.x.
+Compatível com nossa branch [Magento@2.4](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.4) e versionado com 100.2.x.
 
 É necessário ter o cron ativo e configurado.
 
@@ -164,7 +164,7 @@ Compatível com nossa branch [Magento@2.4](https://github.com/getnet-adquirencia
 <i>Magento 2.3.0 até 2.3.x</i>
 </summary>
 
-Compatível com nossa branch [Magento@2.3](https://github.com/getnet-adquirencia/payment-magento/tree/Magento%402.3) e versionado com 100.3.x.
+Compatível com nossa branch [Magento@2.3](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.3) e versionado com 100.3.x.
 
 É necessário ter o cron ativo e configurado.
 
