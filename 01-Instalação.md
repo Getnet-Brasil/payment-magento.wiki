@@ -10,11 +10,22 @@ O método recomendado é via Composer, no entanto caso queira também fazer uma 
 Na pasta do projeto execute:
 <details>
 <summary>
+<i>Para Magento 2.4.5+</i>
+</summary>
+
+```ssh
+composer require getnetadquirencia/payment-magento:~103
+php bin/magento setup:upgrade
+```
+</details>
+
+<details>
+<summary>
 <i>Para Magento 2.4+</i>
 </summary>
 
 ```ssh
-composer require getnetadquirencia/payment-magento:100.2.*
+composer require getnetadquirencia/payment-magento:~102
 php bin/magento setup:upgrade
 ```
 </details>
@@ -25,7 +36,7 @@ php bin/magento setup:upgrade
 </summary>
 
 ```ssh
-composer require getnetadquirencia/payment-magento:100.1.*
+composer require getnetadquirencia/payment-magento:101
 php bin/magento setup:upgrade
 ```
 
