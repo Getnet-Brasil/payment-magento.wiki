@@ -10,7 +10,7 @@ O método recomendado é via Composer, no entanto caso queira também fazer uma 
 Na pasta do projeto execute:
 <details>
 <summary>
-<i>Para Magento 2.4.5+</i>
+<i>Para Magento 2.4.6+</i>
 </summary>
 
 ```ssh
