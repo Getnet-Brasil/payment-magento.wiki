@@ -21,7 +21,7 @@ php bin/magento setup:upgrade
 
 <details>
 <summary>
-<i>Para Magento 2.4+</i>
+<i>Para Magento 2.4.0 < 2.4.6</i>
 </summary>
 
 ```ssh
