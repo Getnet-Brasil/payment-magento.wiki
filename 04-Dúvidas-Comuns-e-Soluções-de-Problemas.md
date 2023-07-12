@@ -1,4 +1,23 @@
 ## Dúvidas Comuns
+
+### Autenticação
+<details>
+<summary>
+<i>Onde obter as informações de credenciais?</i>
+</summary>
+
+Para o Ambiente de produção, os dados estão disponíveis em:
+
+[Minha Conta > Produtos e Serviços > Chaves de autenticação Plataforma Digital](https://minhaconta.getnet.com.br/produtos-servicos/chaves)
+
+> :warning: **Atenção**: As suas chaves ficam codificadas depois de 7 dias que criou a conta Getnet. Após esse prazo você precisa entrar em contato com 4020-4009.
+
+No Ambiente Sandbox:
+
+[Menu Configurações](https://developers.getnet.com.br/dashboard#/api)
+
+</details>
+
 <details>
 <summary>
 <i>Erro 401</i>
@@ -24,22 +43,38 @@ bin/magento getnet:basic:referesh_token
 > :warning: **Atenção**: Os ambientes de Produção, Sandbox ou Homolog, possuem credenciais exclusivas para cada uma delas.
 
 </details>
+
 <details>
 <summary>
-<i>Onde obter as informações de credenciais?</i>
+<i>Eu não posso configurar o cron em minha loja, o que faço?</i>
 </summary>
 
-Para o Ambiente de produção, os dados estão disponíveis em:
+É realmente necessário que a rotina de atualização do token de pagamento seja efetuada, em nosso módulo entregamos ao cron da Magento essa tarefa, no entanto como medida alternativa você pode:
 
-[Minha Conta > Produtos e Serviços > Chaves de autenticação Plataforma Digital](https://minhaconta.getnet.com.br/produtos-servicos/chaves)
+Rodar apenas o grupo de tarefas Getnet
 
-> :warning: **Atenção**: As suas chaves ficam codificadas depois de 7 dias que criou a conta Getnet. Após esse prazo você precisa entrar em contato com 4020-4009.
+Abra o crontab do servidor:
+```ssh
+crontab -e
+```
 
-No Ambiente Sandbox:
+Insira o código baixo no arquivo e salve, lembrando de editar o caminho da root da sua magento.
 
-[Menu Configurações](https://developers.getnet.com.br/dashboard#/api)
+```ssh
+*/15 * * * * /usr/bin/php /var/www/html/bin/magento cron:run --group getnet_paymentmagento_base
+```
+
+Ou implementar apenas a execução de refresh do token
+
+```ssh
+*/15 * * * * /usr/bin/php /var/www/html/bin/magento getnet:basic:referesh_token
+```
+Note que nesse cenário o serviço de conciliação de status não irá ser acionado, por isso não aconselhamos essa ação.
 
 </details>
+
+### Realização de Testes
+
 <details>
 <summary>
 <i>Preciso homologar esse módulo?</i>
@@ -87,6 +122,7 @@ Você ainda pode testar cenários específicos como por exemplo:
 |Bandeira|Número do Cartão|Tipo de Teste|Resultado do Teste|
 |:---:|--- |--- |--- |
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222280001|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
+|![Visa](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270002|Transação Não Autorizada|:no_entry_sign: Cartão Inválido|
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222260003|Transação Não Autorizada|:no_entry_sign: Cartão Vencido|
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270004|Transação Não Autorizada|:no_entry_sign: Estabelecimento Inválido|
@@ -94,43 +130,31 @@ Você ainda pode testar cenários específicos como por exemplo:
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270006|Transação Não Autorizada|:no_entry_sign: Autorização Recusada|
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270007|Transação Não Autorizada|:no_entry_sign: Transação Não Processada|
 |![Mastercard](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/mc.svg)|5155901222270008|Transação Não Autorizada|:no_entry_sign: Excede o Limite de Retiradas|
-|![Visa](https://github.com/Getnet-Brasil/payment-magento/raw/Magento%402.4.6/view/base/web/images/cc/vi.svg)|4012001037141112|Transação Autorizada|:heavy_check_mark: Transação Aprovada|
 
 </details>
 
+### Notificações - Webhook - CallBack
 <details>
 <summary>
-<i>Eu não posso configurar o cron em minha loja, o que faço?</i>
+<i>Como configurar o Webhook</i>
 </summary>
 
-É realmente necessário que a rotina de atualização do token de pagamento seja efetuada, em nosso módulo entregamos ao cron da Magento essa tarefa, no entanto como medida alternativa você pode:
+Você deve obter a url de configuração em 
+> Lojas > Configurações > Vendas > Formas de Pagamento > Getnet > Notificações
+![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/43967a21-e1f5-43a3-afb5-62251ea5de63)
 
-Rodar apenas o grupo de tarefas Getnet
+A url de notificação é composta por:
+{{seu_site}}/getnet/notification/{{metodo}}/seller_id/{{seu_seller_id}}
 
-Abra o crontab do servidor:
-```ssh
-crontab -e
-```
+::warning:: Atenção: Para receber CallBack é necessário enviar email para solicitar liberação da url, para suporte.edigital@getnet.com.br.
 
-Insira o código baixo no arquivo e salve, lembrando de editar o caminho da root da sua magento.
-
-```ssh
-*/15 * * * * /usr/bin/php /var/www/html/bin/magento cron:run --group getnet_paymentmagento_base
-```
-
-Ou implementar apenas a execução de refresh do token
-
-```ssh
-*/15 * * * * /usr/bin/php /var/www/html/bin/magento getnet:basic:referesh_token
-```
-Note que nesse cenário o serviço de conciliação de status não irá ser acionado, por isso não aconselhamos essa ação.
-
+Após configurar os CallBack em sua conta Getnet haverá a comunicação com o seu site para definir os status finais desse pedido, que podem ser:
 </details>
 
 ## Soluções de Problemas
 <details>
 <summary>
-<i>Erro - O pagamento por boleto não está habilitado para esse estabelecimento.</i>
+<i>Erro - O pagamento por boleto</i>
 </summary>
 
 Apenas clientes do banco Santander podem emitir boletos.
@@ -150,10 +174,21 @@ Após obtido, deve se encaminhar as informações para suporte da [Getnet](mailt
 
 <details>
 <summary>
-<i>Magento 2.4.0 até 2.4.3-x</i>
+<i>Magento 2.4.6+</i>
 </summary>
 
-Compatível com nossa branch [Magento@2.4](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.4) e versionado com 100.2.x.
+Compatível com nossa branch [Magento@2.4](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.6) e versionado com 103.x.
+
+É necessário ter o cron ativo e configurado.
+
+</details>
+
+<details>
+<summary>
+<i>Magento 2.4.0 até 2.4.5-x</i>
+</summary>
+
+Compatível com nossa branch [Magento@2.4](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.4) e versionado com 102.x.
 
 É necessário ter o cron ativo e configurado.
 
@@ -164,7 +199,7 @@ Compatível com nossa branch [Magento@2.4](https://github.com/Getnet-Brasil/paym
 <i>Magento 2.3.0 até 2.3.x</i>
 </summary>
 
-Compatível com nossa branch [Magento@2.3](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.3) e versionado com 100.3.x.
+Compatível com nossa branch [Magento@2.3](https://github.com/Getnet-Brasil/payment-magento/tree/Magento%402.3) e versionado com 101.x.
 
 É necessário ter o cron ativo e configurado.
 
