@@ -146,7 +146,7 @@ Você deve obter a url de configuração em
 A url de notificação é composta por:
 {{seu_site}}/getnet/notification/{{metodo}}/seller_id/{{seu_seller_id}}
 
-::warning:: Atenção: Para receber CallBack é necessário enviar email para solicitar liberação da url, para suporte.edigital@getnet.com.br.
+:warning: Atenção: Para receber CallBack é necessário enviar email para solicitar liberação da url, para suporte.edigital@getnet.com.br.
 
 Após configurar os CallBack em sua conta Getnet haverá a comunicação com o seu site para definir os status finais desse pedido, que podem ser:
 </details>
