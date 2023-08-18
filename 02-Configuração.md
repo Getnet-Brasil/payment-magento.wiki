@@ -79,7 +79,7 @@ Detalhes dos Campos
 # Pix
 Aqui você define a configuração para compra via PIX.
 
-![image](https://user-images.githubusercontent.com/1786389/208671884-9c0d2742-3cce-48e7-9686-b67ca3cbcc88.png)
+![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/f1eeac44-09be-42c7-838e-f40678dc064b)
 
 Detalhes dos Campos
 
@@ -87,7 +87,8 @@ Detalhes dos Campos
 |--- |--- |--- |
 |Habilitar|Website|Define se o método está ativo. Formato: Sim/Não|
 |Título|Website|O nome do método de pagamento.|
-|Instrução durante o checkout|Informação exibida para o cliente no checkout|
+|Instrução durante o checkout||Website|Informação exibida para o cliente no checkout|
+|Expiração|Website|É o tempo que o cliente tem para pagar o PIX.|
 |Valor mínimo de pedido|Website|O menor valor do pedido que pode ser pago.|
 |Valor máximo de pedido|Website|O maior valor do pedido que pode ser pago.|
 |Pagamento dos países aplicáveis|Website|Determina os países dos quais você aceita pagamento por transferência bancária. Opções: todos os países permitidos/países específicos|
