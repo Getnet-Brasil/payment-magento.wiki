@@ -6,24 +6,23 @@ Lojas > Configurações > Configuração > Vendas > Forma de pagamento
 # Credenciais
 Aqui será definido a configuração global do método de pagamento.
 
-![image](https://user-images.githubusercontent.com/1786389/208671324-a09aec62-8139-4dfb-8585-d2e5a8846c8f.png)
+![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/f8b3b2b7-71cd-40c1-9937-6ae181b9a10d)
 
 Detalhes dos Campos
 
 |Campo|Visão|Descrição|
 |--- |--- |--- |
 |Nome da Loja|Website|Insira o nome a ser exibido na fatura.|
-|Dinâmico Mcc|Website|Insira o código do seu MCC. Consulte seu gerente de contas Getnet para obter esse valor.|
-|Ambiente|Website|Defini onde será processado o pagamento. Opção: Produção/Sandbox/Homologação|
+|Dinâmico Mcc|Website|Insira o código do seu MCC. Consulte seu gerente de contas Getnet para obter esse valor ou deixe em branco.|
+|Ambiente|Website|Defini onde será processado o pagamento. Opção: Produção/Homologação|
 |Seller Id|Website|Esse valor está presente em sua conta Getnet.|
 |Client Id|Website|Esse valor está presente em sua conta Getnet.|
 |Secret Id|Website|Esse valor está presente em sua conta Getnet.|
-|Debug|Website|Atenção não use debugar quando em ambiente de produção. Opção: Sim/Não|
 
 # Cartão de crédito
 Aqui você define a configuração para compra com cartão de crédito.
 
-![image](https://user-images.githubusercontent.com/1786389/208671519-9ca696ed-e7ba-4135-94b6-8b6c882577ca.png)
+![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/3a8a043b-c1ef-440e-8d35-9a900a1fce8b)
 
 Detalhes dos Campos
 
