@@ -25,7 +25,7 @@ php bin/magento setup:upgrade
 </summary>
 
 ```ssh
-composer require getnetadquirencia/payment-magento:~102
+composer require getnetadquirencia/payment-magento:~101
 php bin/magento setup:upgrade
 ```
 </details>
