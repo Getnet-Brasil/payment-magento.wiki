@@ -39,23 +39,8 @@ Em response é possível ver que Getnet retornou o erro GENERIC-412
 
 Uma vez identificado o problema, conforme detalhamos acima, agora é possível buscar uma solução.
 
-### Erro AUTHENTICATION-401
-
-Esse é um erro de autenticação de sua conta, nesse erro é importante analisar:
-
-1 - Verificar se os seus dados estão corretamente preenchidos em [credenciais](https://github.com/getnet-adquirencia/payment-magento/wiki/02-Configura%C3%A7%C3%A3o#credenciais).
-
-2 - Verificar se o cron está ativo:
-```ssh
-bin/magento cron:install
-```
-
-3 - Testar manualmente a geração do token de autenticação:
-```ssh
-bin/magento getnet:basic:referesh_token
-```
-
-A Getnet trabalha com uma autenticação via bearer, esse token é gerado a cada 1/4 de hora sendo o cron da plataforma é o responsável por essa ação por isso precisa estar ativo. 
-
 ### Erro GENERIC-412
-Esse erro é configuração da conta Getnet você deve entrar em contato com o suporte da Getnet para a solução. Não é necessário nenhuma alteração no módulo.
+Esse erro é configuração da conta Getnet ou Santander você deve entrar em contato com o suporte da Getnet para a solução. Não é necessário nenhuma alteração no módulo.
+
+### Erro PSP
+Esse erro é configuração da conta Getnet ou Santander você deve entrar em contato com o suporte da Getnet para a solução. Não é necessário nenhuma alteração no módulo.
