@@ -141,10 +141,10 @@ Você ainda pode testar cenários específicos como por exemplo:
 
 Você deve obter a url de configuração em 
 > Lojas > Configurações > Vendas > Formas de Pagamento > Getnet > Notificações
-![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/43967a21-e1f5-43a3-afb5-62251ea5de63)
+![image](https://github.com/Getnet-Brasil/payment-magento/assets/1786389/32ee5e2e-8f10-4405-b626-4cd4216bf2c9)
 
 A url de notificação é composta por:
-{{seu_site}}/getnet/notification/{{metodo}}/seller_id/{{seu_seller_id}}
+{{seu_site}}/getnet/notification/all/seller_id/{{seu_seller_id}}
 
 :warning: Atenção: Para receber CallBack é necessário enviar email para solicitar liberação da url, para suporte.edigital@getnet.com.br.
 
