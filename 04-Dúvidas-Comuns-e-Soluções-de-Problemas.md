@@ -54,7 +54,7 @@ Note que nesse cenário o serviço de conciliação de status não irá ser acio
 <i>Preciso homologar esse módulo?</i>
 </summary>
 
-Não, esse módulo já foi homologado pela Getnet.
+Sim, esse módulo já foi homologado pela Getnet mas você ainda assim precisa passar pelo processo de homologação.
 
 </details>
 <details>
