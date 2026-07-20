@@ -14,26 +14,10 @@ Na pasta do projeto execute:
 </summary>
 
 ```ssh
-composer require getnetadquirencia/payment-magento:~103
+composer require getnetadquirencia/payment-magento:~105
 php bin/magento setup:upgrade
 ```
 </details>
-
-<details>
-<summary>
-<i>Para Magento 2.4.0 < 2.4.6</i>
-</summary>
-
-```ssh
-composer require getnetadquirencia/payment-magento:~101
-php bin/magento setup:upgrade
-```
-</details>
-
-<details>
-<summary>
-<i>Para Magento 2.3.x</i>
-</summary>
 
 ```ssh
 composer require getnetadquirencia/payment-magento:~100
