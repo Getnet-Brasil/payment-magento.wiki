@@ -19,12 +19,6 @@ php bin/magento setup:upgrade
 ```
 </details>
 
-```ssh
-composer require getnetadquirencia/payment-magento:~100
-php bin/magento setup:upgrade
-```
-
-</details>
 
 Após a instalação pelo composer:
 
